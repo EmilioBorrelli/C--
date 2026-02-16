@@ -1,0 +1,14 @@
+[
+{
+  "directory": "C:/Portfolio/ImageProcessing/C++/build",
+  "command": "C:\\PROGRA~2\\MIB055~1\\2022\\BUILDT~1\\VC\\Tools\\MSVC\\1444~1.352\\bin\\Hostx64\\x64\\cl.exe  /nologo /TP -IC:\\Portfolio\\ImageProcessing\\C++\\src -IC:\\Portfolio\\ImageProcessing\\C++\\external -external:IC:\\vcpkg\\installed\\x64-windows\\include\\opencv4 -external:W0 /DWIN32 /D_WINDOWS /EHsc /Zi /Ob0 /Od /RTC1 -std:c++17 -MDd /FoCMakeFiles\\image_app.dir\\src\\main.cpp.obj /FdCMakeFiles\\image_app.dir\\ /FS -c C:\\Portfolio\\ImageProcessing\\C++\\src\\main.cpp",
+  "file": "C:/Portfolio/ImageProcessing/C++/src/main.cpp",
+  "output": "C:/Portfolio/ImageProcessing/C++/build/CMakeFiles/image_app.dir/src/main.cpp.obj"
+},
+{
+  "directory": "C:/Portfolio/ImageProcessing/C++/build",
+  "command": "C:\\PROGRA~2\\MIB055~1\\2022\\BUILDT~1\\VC\\Tools\\MSVC\\1444~1.352\\bin\\Hostx64\\x64\\cl.exe  /nologo /TP -IC:\\Portfolio\\ImageProcessing\\C++\\src -IC:\\Portfolio\\ImageProcessing\\C++\\external -external:IC:\\vcpkg\\installed\\x64-windows\\include\\opencv4 -external:W0 /DWIN32 /D_WINDOWS /EHsc /Zi /Ob0 /Od /RTC1 -std:c++17 -MDd /FoCMakeFiles\\image_app.dir\\src\\image\\image.cpp.obj /FdCMakeFiles\\image_app.dir\\ /FS -c C:\\Portfolio\\ImageProcessing\\C++\\src\\image\\image.cpp",
+  "file": "C:/Portfolio/ImageProcessing/C++/src/image/image.cpp",
+  "output": "C:/Portfolio/ImageProcessing/C++/build/CMakeFiles/image_app.dir/src/image/image.cpp.obj"
+}
+]
